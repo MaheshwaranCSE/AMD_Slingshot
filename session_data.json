@@ -1,0 +1,212 @@
+[
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:16:52.957Z",
+        "tabSwitches": 3,
+        "copyPasteEvents": 0,
+        "windowBlurs": 3,
+        "overlaysDetected": 2,
+        "risk_score": 80.0,
+        "received_at": "2026-02-27T10:46:53.025546"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:17:22.959Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 3,
+        "risk_score": 80.0,
+        "received_at": "2026-02-27T10:47:23.019181"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:17:52.955Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 0.0,
+        "received_at": "2026-02-27T10:47:52.998232"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T00:00:00.000Z",
+        "tabSwitches": 2,
+        "copyPasteEvents": 0,
+        "windowBlurs": 5,
+        "overlaysDetected": 0,
+        "risk_score": 62.45,
+        "received_at": "2026-02-27T10:48:16.855720"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:18:22.959Z",
+        "tabSwitches": 2,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 4.25,
+        "received_at": "2026-02-27T10:48:23.005684"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:25:09.472Z",
+        "tabSwitches": 0,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 1.65,
+        "received_at": "2026-02-27T10:55:09.506876"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:38:19.921Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 0.0,
+        "received_at": "2026-02-27T11:08:19.972475"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:38:29.918Z",
+        "tabSwitches": 0,
+        "copyPasteEvents": 1,
+        "windowBlurs": 0,
+        "overlaysDetected": 0,
+        "risk_score": 2.02,
+        "received_at": "2026-02-27T11:08:29.941441"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:38:49.922Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 0.0,
+        "received_at": "2026-02-27T11:08:49.944608"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:39:33.076Z",
+        "tabSwitches": 2,
+        "copyPasteEvents": 0,
+        "windowBlurs": 2,
+        "overlaysDetected": 0,
+        "risk_score": 24.41,
+        "received_at": "2026-02-27T11:09:33.106737"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:39:43.070Z",
+        "tabSwitches": 0,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 1.65,
+        "received_at": "2026-02-27T11:09:43.127287"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:39:48.073Z",
+        "tabSwitches": 0,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 1.65,
+        "received_at": "2026-02-27T11:09:48.106579"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:39:53.072Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 0.0,
+        "received_at": "2026-02-27T11:09:53.091687"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:40:13.072Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 2,
+        "overlaysDetected": 0,
+        "risk_score": 25.7,
+        "received_at": "2026-02-27T11:10:13.096797"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:40:43.067Z",
+        "tabSwitches": 0,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 1.65,
+        "received_at": "2026-02-27T11:10:43.135890"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:41:03.093Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 0.0,
+        "received_at": "2026-02-27T11:11:03.153819"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:41:44.354Z",
+        "tabSwitches": 0,
+        "copyPasteEvents": 0,
+        "windowBlurs": 2,
+        "overlaysDetected": 0,
+        "risk_score": 30.79,
+        "received_at": "2026-02-27T11:11:44.388130"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:42:04.348Z",
+        "tabSwitches": 2,
+        "copyPasteEvents": 0,
+        "windowBlurs": 2,
+        "overlaysDetected": 0,
+        "risk_score": 24.41,
+        "received_at": "2026-02-27T11:12:04.366830"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:42:09.352Z",
+        "tabSwitches": 0,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 1.65,
+        "received_at": "2026-02-27T11:12:09.363681"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:43:09.120Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 0.0,
+        "received_at": "2026-02-27T11:13:09.161895"
+    },
+    {
+        "candidate_id": "cand_001",
+        "timestamp": "2026-02-27T05:45:29.875Z",
+        "tabSwitches": 1,
+        "copyPasteEvents": 0,
+        "windowBlurs": 1,
+        "overlaysDetected": 0,
+        "risk_score": 0.0,
+        "received_at": "2026-02-27T11:15:29.893758"
+    }
+]
